@@ -28,4 +28,9 @@ La propuesta combina **dos módulos de sombra desmontables**, cuatro bancos acce
 
 ## Equipo y seguimiento
 
-Biel coordinó la planificación; Arnau se centró en la investigación y las fuentes; Clàudia, en el análisis urbano y las zonas vulnerables; y Elsa, en el diseño de la solución y el prototipo. El [diagrama de Gantt](./GANTT.md) muestra la secuencia del trabajo y el [tablero Kanban](./KANBAN.md) permite consultar el estado de las tareas.
+El [diagrama de Gantt](./GANTT.md) distingue dos calendarios:
+
+- **Trabajo académico (A1–A10).** La planificación abarca del 9 de noviembre al 17 de diciembre de 2026. Arnau se encarga de la revisión bibliográfica y comparte el diagnóstico con Clàudia, que compara zonas y alternativas con Elsa. Biel prepara el plan de gestión y comparte el análisis de costes y riesgos con Arnau, y el de gobernanza con Clàudia. Elsa y Arnau se encargan del prototipo y las pruebas. Las tres últimas tareas son conjuntas: revisión del 14 al 15 de diciembre, ensayo el 16 y entrega y presentación previstas para el **17 de diciembre**.
+- **Piloto municipal hipotético (T1–T10).** El segundo calendario estima **27 semanas** a partir del 1 de marzo de 2027. La ruta crítica pasa por la selección del emplazamiento, los permisos y la financiación, las compras, la instalación, la activación, el seguimiento en verano y la evaluación final. Son plazos de una posible intervención, no actuaciones municipales confirmadas.
+
+Para saber **qué estaba previsto**, consulta el [calendario académico por tarea](./2_plan_gestion/gantt_academico.csv). Para saber **qué ha validado el equipo**, consulta el [tablero Kanban](./KANBAN.md). En la versión actual, las diez tareas académicas figuran en «Pendiente de validación / cierre»: que exista un documento o haya llegado su fecha prevista no significa que el equipo lo haya aprobado.
