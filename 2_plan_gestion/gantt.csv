@@ -1,0 +1,11 @@
+﻿id,actividad,inicio,fin exclusivo,duracion_semanas,responsable
+T1,Diagnóstico y selección de emplazamiento,2027-03-01,2027-03-22,3.0,Clàudia
+T2,Consulta vecinal y diseño accesible,2027-03-22,2027-04-12,3.0,Elsa
+T3,Permisos y financiación,2027-03-22,2027-04-26,5.0,Biel
+T4,Compras y fabricación,2027-04-26,2027-05-24,4.0,Biel
+T5,Mediciones de referencia y datos,2027-03-22,2027-04-12,3.0,Arnau
+T6,Dashboard y validación de datos,2027-04-12,2027-05-03,3.0,Elsa
+T7,Instalación y recepción técnica,2027-05-24,2027-06-07,2.0,Biel
+T8,Activación y formación,2027-06-07,2027-06-14,1.0,Clàudia
+T9,Seguimiento durante verano,2027-06-14,2027-08-23,10.0,Arnau
+T10,Evaluación y decisión de escala,2027-08-23,2027-09-06,2.0,Todos

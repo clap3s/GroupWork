@@ -1,0 +1,11 @@
+﻿ID,Tarea,Responsable,Inicio,Fin inclusivo,Estado
+A1,Contexto y revisión bibliográfica,Arnau,2026-11-09,2026-11-15,Planificado; estado por confirmar
+A2,Fuentes y diagnóstico,Arnau / Clàudia,2026-11-16,2026-11-22,Planificado; estado por confirmar
+A3,Zonas y alternativas,Clàudia / Elsa,2026-11-23,2026-11-29,Planificado; estado por confirmar
+A4,"Charter, WBS, cronograma, RACI",Biel,2026-11-30,2026-12-06,Planificado; estado por confirmar
+A5,"Presupuesto, riesgos e impacto",Biel / Arnau,2026-12-07,2026-12-11,Planificado; estado por confirmar
+A6,Gobernanza y comunicación,Clàudia / Biel,2026-12-07,2026-12-12,Planificado; estado por confirmar
+A7,Prototipo y pruebas,Elsa / Arnau,2026-12-10,2026-12-14,Planificado; estado por confirmar
+A8,Integración y revisión crítica,Todos,2026-12-14,2026-12-15,Planificado; estado por confirmar
+A9,Ensayo y ajustes finales,Todos,2026-12-16,2026-12-16,Planificado; estado por confirmar
+A10,Entrega y presentación (fecha de entrega),Todos,2026-12-17,2026-12-17,Planificado; estado por confirmar

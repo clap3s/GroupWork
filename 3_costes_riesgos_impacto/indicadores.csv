@@ -1,0 +1,9 @@
+﻿ID,Indicador,Unidad,Línea base,Meta,Método,Frecuencia,Responsable
+I1,Superficie de sombra útil nueva,m²,0 (incremental),≥50,Plano y medición solar a hora fija,Recepción y verano,Elsa
+I2,Módulos de sombra instalados,unidades,0,2,Acta de recepción,Recepción,Biel
+I3,Diferencia de temperatura del aire control menos intervención,°C,Medir antes,≥2 (hipótesis a contrastar),"Sensores pareados, mediana de diferencias corregidas por línea base",Verano semanal,Arnau
+I4,Usos observados por semana,"visitas, no personas únicas",Medir antes,≥200,Conteos de franjas fijas; extrapolación explícita si procede,Semanal,Clàudia
+I5,Percepción de confort favorable,%,Medir antes,≥70%,"Encuesta anónima voluntaria, n≥30",Antes/después,Clàudia
+I6,Registros válidos,%,No aplicable,≥90%,Registros válidos/esperados ×100,Semanal,Arnau
+I7,Mantenimiento dentro del presupuesto,€/año,No aplicable,≤2600,Facturas y órdenes de trabajo,Anual,Biel
+I8,Accesibilidad y paso libre,% lista verificada,Auditar antes,100% requisitos aplicables,Inspección técnica + paseo accesible,Recepción y trimestral,Elsa

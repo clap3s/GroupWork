@@ -1,0 +1,11 @@
+﻿id,paquete,tarea,predecesoras,optimista_sem,probable_sem,pesimista_sem,entregable,responsable
+T1,1,Diagnóstico y selección de emplazamiento,,2,3,4,Informe y localización candidata,Clàudia
+T2,2,Consulta vecinal y diseño accesible,T1,2,3,4,Diseño y acta de consulta,Elsa
+T3,2,Permisos y financiación,T1,3,5,7,Autorización y financiación,Biel
+T4,3,Compras y fabricación,T2;T3,3,4,5,Elementos recibidos,Biel
+T5,3,Mediciones de referencia y datos,T1,2,3,4,Protocolo y referencia inicial,Arnau
+T6,3,Dashboard y validación de datos,T5,2,3,4,Visor validado,Elsa
+T7,4,Instalación y recepción técnica,T4,1,2,3,Dos módulos y mobiliario,Biel
+T8,4,Activación y formación,T6;T7,1,1,1,Piloto operativo,Clàudia
+T9,5,Seguimiento durante verano,T8,8,10,12,Registro de campo,Arnau
+T10,5,Evaluación y decisión de escala,T9,1,2,3,Informe final,Todos

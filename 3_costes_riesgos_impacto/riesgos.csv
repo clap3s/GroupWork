@@ -1,0 +1,10 @@
+﻿ID,Riesgo,P,I,P×I,Responsable,Respuesta,P residual,I residual,Residual,Disparador
+R1,Permiso o financiación no obtenidos,4,5,20,Biel,Aprobación previa; no comprar antes de autorización,2,5,10,Sin permiso al cierre de T3
+R2,Ola de calor durante obra,3,5,15,Biel,Parar según protocolo de seguridad; trabajar en horas frescas,2,4,8,Alerta oficial
+R3,Sobrecoste de proveedores,4,4,16,Biel,Tres ofertas; contingencia 15%; rediseñar si supera techo,2,4,8,Desviación >10%
+R4,Poca participación / uso desigual,3,4,12,Clàudia,"Codiseño, carteles accesibles y sesiones con asociaciones",2,3,6,Menos de 20 aportaciones
+R5,Medición sesgada o sensor defectuoso,4,4,16,Arnau,"Calibración, sensor de control, protocolo y registros faltantes",2,3,6,>10% de registros ausentes
+R6,Vandalismo o fallo estructural,3,5,15,Biel,"Inspección, anclajes certificados y mantenimiento",2,4,8,Daño observado
+R7,Consumo hídrico excesivo,3,3,9,Elsa,"Especies adaptadas, riego eficiente y registro de agua",2,2,4,Riego > presupuesto
+R8,Información digital obsoleta,3,4,12,Elsa,"Fecha visible, enlaces oficiales y responsable de actualización",2,3,6,Fuente sin actualizar
+R9,Desplazamiento de usos del espacio,2,4,8,Clàudia,Conservar paso libre y acceso universal; evaluación vecinal,1,4,4,Queja de accesibilidad
