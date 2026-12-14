@@ -1,53 +1,31 @@
-# GroupWork
-Treball Gestió Projectes
-# Isla de Calor Urbana en Barcelona
+# BCN Fresca · Isla de calor urbana en Barcelona
 
-## 1. Descripción del proyecto
+¿Dónde sería más útil instalar un punto de sombra en Barcelona y cómo sabríamos si funciona? **BCN Fresca** es un trabajo de Gestión de Proyectos que desarrolla esa pregunta desde el diagnóstico hasta el diseño de un piloto y dos prototipos digitales.
 
-Este proyecto se centra en el estudio del fenómeno de la isla de calor urbana en Barcelona. Este fenómeno provoca que las temperaturas en las zonas urbanas sean superiores a las de las áreas periféricas o rurales debido a factores como la elevada concentración de edificios, el asfalto, la falta de vegetación y la actividad humana.
+[Memoria del proyecto](./entrega/BCN_Fresca_Memoria.pdf) · [Presentación](./entrega/BCN_Fresca_Presentacion.pdf) · [Guía del prototipo](./5_prototipo/LEEME.md)
 
-El proyecto pretende analizar este problema y explorar posibles soluciones para reducir sus efectos y mejorar la sostenibilidad y la habitabilidad de la ciudad.
+## El proyecto en contexto
 
-## 2. Objetivos
+El asfalto y la falta de vegetación favorecen la acumulación de calor, pero un mapa de temperaturas no basta para decidir dónde intervenir: también importa quién utiliza el espacio, si hay sombra en las horas de más calor y qué refugios climáticos quedan cerca.
 
-- Comprender las causas y consecuencias de la isla de calor urbana en Barcelona.
-- Identificar las zonas de la ciudad más vulnerables a las altas temperaturas.
-- Analizar posibles soluciones para reducir el calor urbano.
-- Proponer una intervención sostenible y viable para mejorar el confort térmico de la población.
-- Desarrollar una herramienta visual o prototipo que permita comunicar los resultados del proyecto.
+La propuesta combina **dos módulos de sombra desmontables**, cuatro bancos accesibles y seis jardineras con señalización hacia los refugios oficiales. Para evaluar el efecto local, el equipo plantea comparar las lecturas de dos sensores en la intervención con las de otros dos en puntos de control. Ciutat Meridiana es la primera candidata; el Raval y el Besòs i el Maresme sirven de contraste. **El emplazamiento no es definitivo y el piloto no se ha instalado.**
 
-## 3. Finalidad del proyecto
+## Materiales del repositorio y proceso de trabajo
 
-Contribuir a una Barcelona más sostenible, resiliente y adaptada al cambio climático, promoviendo soluciones urbanas que reduzcan los efectos de las altas temperaturas y mejoren la calidad de vida de sus habitantes.
+| Etapa | Qué hicimos y dónde consultarlo |
+|---|---|
+| 1. Del problema a la idea | Identificamos las causas del calor urbano y los grupos más expuestos. [Comparamos tres alternativas](./1_reto_idea/alternativas.md): plantar árboles, crear solo una aplicación o combinar sombra modular e información. Elegimos la tercera por su equilibrio entre efecto inmediato, equidad, rapidez y circularidad. |
+| 2. De la idea al plan | Delimitamos el alcance, dividimos la intervención en tareas y asignamos responsables. El [plan de gestión](./2_plan_gestion/plan_gestion.md) reúne la planificación; el análisis PERT y el diagrama de Gantt permiten ver qué actividades dependen de otras. |
+| 3. Costes, riesgos e impacto | Estimamos cuánto costaría el piloto y qué podría impedir su ejecución. El [resumen de costes y riesgos](./3_costes_riesgos_impacto/resumen_costes_riesgos.md) recoge los supuestos; la [teoría del cambio](./3_costes_riesgos_impacto/teoria_del_cambio.md) relaciona la intervención con lo que se mediría: sombra útil, temperatura y uso del espacio. |
+| 4. Participación y decisiones | Identificamos a los actores implicados y definimos a quién consultar, quién tomaría las decisiones y cómo comunicar los avances. El [modelo de gobernanza](./4_stakeholders_gobernanza/gobernanza.md) documenta esa distribución. |
+| 5. Prototipo y entrega | Tradujimos la propuesta en un panel para comparar decisiones y una web para la ciudadanía. Documentamos las [pruebas del prototipo](./5_prototipo/PRUEBAS_V3.md) y reunimos la memoria, las diapositivas y el guion de defensa en la [entrega final](./entrega/). |
 
-## 4. Criterios mínimos de éxito
+## Cómo empezar
 
-- Definir y documentar el problema de la isla de calor urbana en Barcelona.
-- Identificar las principales causas y zonas afectadas.
-- Realizar un análisis basado en información y datos disponibles.
-- Diseñar una propuesta de solución sostenible.
-- Desarrollar un prototipo, mapa o dashboard que represente la propuesta.
-- Elaborar una página o espacio web para presentar el proyecto.
-- Definir las responsabilidades y tareas de cada miembro del equipo.
-- Completar la planificación mediante un diagrama de Gantt y un tablero Kanban.
+1. Descarga el repositorio y abre el [panel de decisión](./5_prototipo/dashboard/dashboard.html) en un navegador. Cambia del escenario base al alto para comparar costes; después, aumenta el peso de la equidad y observa cómo cambia la puntuación de los barrios candidatos.
+2. Explora el mapa de los 73 barrios. Al abrirlo muestra **datos ficticios**, no temperaturas en directo. El [anexo del mapa térmico](./5_prototipo/dashboard/ANEXO_MAPA_TERMICO.md) explica cómo consultar temperaturas históricas de superficie o importar datos verificables.
+3. Abre la [web ciudadana](./5_prototipo/webapp/index.html), consulta el enlace a la red oficial de refugios y prueba a registrar una valoración. El comentario se guarda en el navegador: no se envía al Ayuntamiento.
 
-## 5. Organización del equipo y distribución de roles
+## Equipo y seguimiento
 
-El proyecto será desarrollado por un equipo de cuatro integrantes:
-
-- Biel: coordinación general del proyecto, seguimiento de tareas y planificación.
-- Arnau: investigación del fenómeno de la isla de calor urbana y recopilación de datos.
-- Clàudia: análisis urbano, identificación de zonas afectadas y estudio de las causas.
-- Elsa: diseño de posibles soluciones y desarrollo del prototipo.
-
-Todos los integrantes participarán en las decisiones principales, la evaluación de resultados y la elaboración de la presentación final.
-
-## 6. Planificación y seguimiento
-
-Para organizar y controlar el desarrollo del proyecto se utilizarán dos herramientas principales:
-
-- **Diagrama de Gantt:** permitirá visualizar las actividades del proyecto, su duración y el orden en que se llevarán a cabo.
-- **Tablero Kanban:** permitirá organizar las tareas, asignar responsables y realizar un seguimiento de su estado mediante tres categorías: pendientes, en proceso y completadas.
-
-Estas herramientas facilitarán la coordinación y el seguimiento del trabajo de todos los integrantes del equipo.
-
+Biel coordinó la planificación; Arnau se centró en la investigación y las fuentes; Clàudia, en el análisis urbano y las zonas vulnerables; y Elsa, en el diseño de la solución y el prototipo. El [diagrama de Gantt](./GANTT.md) muestra la secuencia del trabajo y el [tablero Kanban](./KANBAN.md) permite consultar el estado de las tareas.
