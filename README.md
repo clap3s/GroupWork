@@ -2,7 +2,7 @@
 
 ¿Dónde sería más útil instalar un punto de sombra en Barcelona y cómo sabríamos si funciona? **BCN Fresca** es un trabajo de Gestión de Proyectos que desarrolla esa pregunta desde el diagnóstico hasta el diseño de un piloto y dos prototipos digitales.
 
-[Memoria del proyecto](./entrega/BCN_Fresca_Memoria.pdf) · [Presentación](./entrega/BCN_Fresca_Presentacion.pdf) · [Guía del prototipo](./5_prototipo/LEEME.md)
+[Memoria del proyecto](./entrega/BCN_Fresca_Memoria_Revisada.pdf) · [Presentación](./entrega/BCN_Fresca_Presentacio_Revisada.pdf) · [Guion de defensa](./entrega/BCN_Fresca_Guio_Defensa_10min_Revisat.pdf) · [Guía del prototipo](./5_prototipo/LEEME.md)
 
 ## El proyecto en contexto
 
